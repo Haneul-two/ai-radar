@@ -309,3 +309,4 @@
 - 변경: 기본 레지스트리에서 gpters 제외(어댑터·테스트 보존), 화면 로더의 중단 출처 목록 `RETIRED_SOURCES = dacon, gpters`. 원본 JSON 수정 없음.
 - 재발 방지: 출처 일부 실패는 workflow가 성공으로 끝나 사이트를 열어야 알 수 있었다(이번 3일, NVIDIA 10월 6일·11월 5일). `collectors/opportunities/health.py`+`tools/check_source_health.py`를 추가해 수집 전 직전 `ingest-status.json`을 남겨 두고, 같은 출처가 직전·이번 실행 모두 실패면 workflow를 실패로 표시해 GitHub 실패 메일로 알린다(첫 실패·새 출처는 알리지 않음). 처음엔 "마지막 성공 후 36시간"으로 만들었으나 Codex 리뷰 MEDIUM 2건(같은 날 수동 재실행의 연속 실패 누락, 예약 하루 누락 시 첫 실패에 알림)으로 직전 상태 비교로 바꿨다.
 - 검증: 재현 테스트 먼저 추가(레지스트리·로더·연속 실패 3곳 실패 확인) → Python 375·Node 123 통과, offline 계약 517건 통과.
+- 운영 배포 완료: PR #17 merge 26df647(CI python·node pass), 수동 수집 run 46375701286 success, 데이터 37c54a8과 Pages built 일치. 새 단계 로그 "직전 상태: 26df647"·"연속 실패 출처 0곳 / 전체 16곳". 공개 `ingest-status.json`(2026-11-30T07:41:56Z) 16출처 모두 ok·gpters 없음. 공개 실Edge 1440/390 실패 문구 없음·지피터스 표기 없음·카드 147·가로 넘침 없음·pageerror 0. Codex 2차 리뷰(MEDIUM 1·LOW 2) 반영 커밋 d04bb90은 재리뷰하지 않았다.

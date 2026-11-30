@@ -112,3 +112,5 @@ node --test tests/*.test.mjs
 - 2026-11-24 운영 배포 완료: PR #15 merge dfee958, 수집 run 45307300664 success, 데이터 16df022와 Pages built 일치. 공개 17출처 모두 ok·486건, 공개 실Edge 1440/390 실패 문구 없음·pageerror 0. 앞의 브랜치 서술은 당시 기록이다.
 
 - 2026-11-30 지피터스 수집 중단(수집 서버 HTTP 403, 활성 16출처)·연속 실패 알림 추가. Python 375·Node 123 통과. 브랜치 `fix/gpters-retire-health-alert-20261130`. 상세 `docs/HISTORY.md`.
+
+- 2026-11-30 운영 배포 완료: PR #17 merge 26df647, 수집 run 46375701286 success, 데이터 37c54a8와 Pages built 일치. 공개 16출처 모두 ok, 실Edge 1440/390 실패 문구 없음·pageerror 0. 앞의 브랜치 서술은 당시 기록이다.
