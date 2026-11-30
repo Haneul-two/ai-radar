@@ -22,7 +22,7 @@
 - 필터는 URL query 우선 → localStorage → 기본값. 잘못된 값은 기본값으로 복구
 - 수집 출처 14곳: 기존 6곳(Devpost · 위비티 · AI Summit Seoul · 서초 AI 페스타 · NVIDIA AI Day Seoul · AI FESTA) + 콘테스트코리아 · Dev-Event · AI EXPO KOREA + 2026-10-28 추가 LOTTE AX CHALLENGE(공식) · 링커리어(기업 챌린지가 일찍 올라오는 공모전 모음) + 2026-11-11 추가 지피터스·공식 확인, 모두의연구소, 서울 AI 허브. 지피터스는 최근 뉴스레터에서 행사 링크를 발견하고 승인된 공식 사이트에서 국내 AI 행사·일정을 확인한 항목만 사용합니다. 제목의 `AX`(AI 전환)도 AI 관련으로 본다. 공식 행사 출처는 지정한 사이트만 매일 다시 확인하며 웹 전체 행사 발견을 보장하지 않습니다. 출처별 한도·한계는 `docs/sources.md`, 검토 후 반려한 후보와 사유는 [`docs/evidence/radar-source-audit.md`](docs/evidence/radar-source-audit.md). 운영 중 AI API 호출·토큰 사용은 없습니다.
 - 2026-11-18 추가 3곳(17출처): 모두콘(공식 JSON-LD), 루마(공식 iCal 구독 피드: 서울 탐색 + AI 주최자 캘린더, 한국 위치 일정만), 주요 AI 학회(ccfddl 공개 일정, NeurIPS·ICML 등 11곳). 해외 현장 행사는 주요 AI 학회 출처에서만 받습니다.
-- DACON 자동 수집과 화면 표시를 중단하고 기존 데이터는 보존합니다. 이벤터스는 수집하지 않습니다. 새 출처의 한도와 공식 확인 범위는 `docs/sources.md`를 참고하세요. 배포 검증 결과는 `docs/HISTORY.md`에 기록합니다.
+- DACON 자동 수집과 화면 표시를 중단하고 기존 데이터는 보존합니다. 지피터스도 2026-11-30부터 같은 방식으로 중단했습니다(사이트 보안이 GitHub 수집 서버의 글 요청을 HTTP 403으로 막음, 현재 활성 16출처). 이벤터스는 수집하지 않습니다. 새 출처의 한도와 공식 확인 범위는 `docs/sources.md`를 참고하세요. 배포 검증 결과는 `docs/HISTORY.md`에 기록합니다.
 - AI Summit 응답 진단: `python tools/diagnose_aisummit.py`. 기존 robots/호스트/2.5MB 제한으로 읽고 크기·본문 위치·날짜 파싱 결과만 출력합니다. `Test` workflow를 수동 실행하면 같은 진단을 GitHub runner에서도 수행합니다.
 - AI EXPO는 공식 사이트 조회 실패 시 접근이 허용된 SHOWALA 공개 행사 기록으로 동일 행사인지 검증해 갱신합니다. 실제 확인 출처를 표시하며 기존 행사 ID를 유지합니다. `python tools/diagnose_aiexpo.py`와 `Test` 수동 실행으로 기본·대체 경로를 진단할 수 있습니다.
 
@@ -110,7 +110,7 @@ collectors/opportunities/   수집 파이프라인
 
 ## 자동 업데이트
 
-`.github/workflows/update.yml`은 하루 1회(09:00 KST, cron `0 0 * * *`) 실행되며(수집 step 제한 18분·job 25분), 저장소 변수 `ENABLE_OPPORTUNITY_UPDATES == 'true'`일 때만 동작합니다. 이 변수는 실제로 `true`로 설정돼 활성화됐고, 첫 실행은 수동 `workflow_dispatch`(run 38190817956, 성공)였습니다. 예약(`schedule`) 실행은 run 38352906516(2026-10-13T05:44:01Z)과 38508066853(2026-10-14T03:47:32Z)이 success로 확인됐습니다. cron 설정은 UTC 00:00(KST 09:00)이지만 실제 실행 시각은 위와 같이 지연되므로 정시 실행이라고 단정하지 않습니다. 수집기가 전부 실패(종료 코드 1)해도 tests 통과 후 `ingest-status.json`의 실패 상태를 commit하고 마지막에 workflow를 실패로 표시합니다. 기존 데이터 손상(종료 코드 2)은 commit하지 않습니다.
+`.github/workflows/update.yml`은 하루 1회(09:00 KST, cron `0 0 * * *`) 실행되며(수집 step 제한 18분·job 25분), 저장소 변수 `ENABLE_OPPORTUNITY_UPDATES == 'true'`일 때만 동작합니다. 이 변수는 실제로 `true`로 설정돼 활성화됐고, 첫 실행은 수동 `workflow_dispatch`(run 38190817956, 성공)였습니다. 예약(`schedule`) 실행은 run 38352906516(2026-10-13T05:44:01Z)과 38508066853(2026-10-14T03:47:32Z)이 success로 확인됐습니다. cron 설정은 UTC 00:00(KST 09:00)이지만 실제 실행 시각은 위와 같이 지연되므로 정시 실행이라고 단정하지 않습니다. 수집기가 전부 실패(종료 코드 1)해도 tests 통과 후 `ingest-status.json`의 실패 상태를 commit하고 마지막에 workflow를 실패로 표시합니다. 기존 데이터 손상(종료 코드 2)은 commit하지 않습니다. 같은 출처가 직전 실행과 이번 실행에서 연속 실패하면 `tools/check_source_health.py`가 workflow를 실패로 표시해 GitHub 실패 메일로 알립니다. 하루짜리 일시 오류는 알리지 않습니다.
 
 `GITHUB_TOKEN`으로 push한 commit은 branch 기반 Pages build를 자동으로 실행하지 않습니다. 그래서 commit 직후 `pages: write` 권한으로 Pages API(`POST /repos/{owner}/{repo}/pages/builds`)를 호출해 최신 master의 재빌드를 명시적으로 요청합니다(종료 코드 2에서는 실행하지 않음). 첫 수동 실행에서 이 API 재빌드가 실제로 작동했고 Pages 최신 빌드가 데이터 커밋 2427883과 일치했습니다.
 

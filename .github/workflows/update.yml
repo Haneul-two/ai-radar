@@ -30,6 +30,17 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # 연속 실패 판정용으로 직전 실행의 상태 파일을 남겨 둔다. 대기 중에 앞선 실행이 push했을 수 있어
+      # 체크아웃한 파일이 아니라 원격 브랜치 최신 커밋에서 읽는다. 못 읽으면 경고만 남기고 수집은 계속한다.
+      - name: Keep previous source status
+        run: |
+          if git fetch --depth=1 origin "$GITHUB_REF_NAME" && git show FETCH_HEAD:data/ingest-status.json > "$RUNNER_TEMP/prev-ingest-status.json"; then
+            echo "직전 상태: $(git rev-parse --short FETCH_HEAD)"
+          else
+            rm -f "$RUNNER_TEMP/prev-ingest-status.json"
+            echo "::warning title=연속 실패 판정 생략::직전 ingest-status.json을 읽지 못했습니다."
+          fi
+
       # 종료 코드 1(모든 소스 실패)도 ingest-status.json 실패 상태를 사이트에 전달해야 하므로 여기서 멈추지 않는다.
       # 종료 코드 2(기존 데이터 손상)는 아무것도 쓰지 않고, 아래 tests가 손상 데이터를 잡아 push를 막는다.
       - name: Collect opportunities
@@ -62,6 +73,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: gh api --method POST "repos/${GH_REPO}/pages/builds"
+
+      # 일부 출처만 실패하면 위 단계는 성공으로 끝나 사이트를 열어 봐야 실패를 알 수 있었다(2026-11-28~30 지피터스 3일).
+      # 같은 출처가 직전 실행과 이번 실행에서 연속 실패하면 실행을 실패로 표시해 GitHub 실패 메일로 알린다(첫 실패는 알리지 않음).
+      - name: Check persistent source failures
+        if: always() && steps.collect.outputs.exit_code == '0'
+        run: python tools/check_source_health.py "$RUNNER_TEMP/prev-ingest-status.json" data/ingest-status.json
 
       - name: Fail if collector failed
         if: always() && steps.collect.outcome == 'failure'
