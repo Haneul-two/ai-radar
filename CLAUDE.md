@@ -69,6 +69,8 @@ data/opportunities.json, ingest-status.json  ←  collectors/opportunities/ (백
 - 마감이 없는 루마·모두콘 행사가 마감순 목록 140번째 근처로 밀렸다 → 마감 없는 행사는 개최일 기준으로 마감 항목 사이에 둔다(정렬에만 쓰고 마감 날짜를 만들지 않는다).
 - NVIDIA 행사 종료 후 페이지가 "다시 보기"로 바뀌어 날짜가 사라지자 갱신 실패가 떴다 → 종료 안내 페이지는 오류가 아니라 0건 성공으로 둔다(title 근거가 있을 때만).
 - 지피터스가 sitemap을 사이트 전체 색인으로 옮기고 본문 태그를 바꿔 갱신 실패가 떴다 → sitemap 색인은 하위 파일까지 따라가고, 본문 선택자는 한 단계 감싸져도 찾게 둔다.
+- 지피터스가 GitHub 수집 서버의 글 요청만 403으로 막아 3일간 실패가 떴다(로컬은 정상) → 사이트가 수집 서버를 막으면 우회하지 않고 DACON처럼 중단(`sources/__init__.py` 제외 + `assets/data.mjs` `RETIRED_SOURCES`). 로컬 성공만으로 운영 정상이라 판단하지 않는다.
+- 출처 일부 실패는 workflow가 성공으로 끝나 며칠씩 몰랐다 → 같은 출처 2회 연속 실패 시 `tools/check_source_health.py`가 workflow를 실패로 표시한다(GitHub 메일).
 - 해외 현장 행사는 `rules.GLOBAL_OFFLINE_SOURCES`(majorconf)에서만 받는다 → 사용자가 해외는 대형 학회만 원했고, 다른 출처의 해외 오프라인이 섞이지 않게 하기 위해서다.
 
 ## 명령
@@ -108,3 +110,5 @@ node --test tests/*.test.mjs
 - 2026-11-24 출처 수정: NVIDIA(행사 종료 다시 보기 페이지)·지피터스(sitemap 색인 이동·본문 태그 변경) 갱신 실패 수정, Codex 리뷰 3건 반영. Python 369·Node 122 통과, 실조회 2곳 ok. 브랜치 `fix/nvidia-gpters-source-20261124`. 상세 `docs/HISTORY.md`.
 
 - 2026-11-24 운영 배포 완료: PR #15 merge dfee958, 수집 run 45307300664 success, 데이터 16df022와 Pages built 일치. 공개 17출처 모두 ok·486건, 공개 실Edge 1440/390 실패 문구 없음·pageerror 0. 앞의 브랜치 서술은 당시 기록이다.
+
+- 2026-11-30 지피터스 수집 중단(수집 서버 HTTP 403, 활성 16출처)·연속 실패 알림 추가. Python 375·Node 123 통과. 브랜치 `fix/gpters-retire-health-alert-20261130`. 상세 `docs/HISTORY.md`.

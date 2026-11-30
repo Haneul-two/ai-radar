@@ -7,10 +7,11 @@ from collectors.opportunities.urlsafe import is_fetch_allowed
 
 class CommunityRegistryTest(unittest.TestCase):
     def test_active_sources_and_priority(self):
+        # 지피터스는 2026-11-28부터 GitHub 수집 서버의 글 요청을 403으로 막아 2026-11-30 수집을 중단했다(DACON과 같은 처리).
         self.assertEqual([s.id for s in default_sources()], [
             'devpost', 'wevity', 'aisummit', 'seocho', 'nvidia', 'aifesta',
             'contestkorea', 'devevent', 'aiexpo', 'lotteax', 'linkareer',
-            'gpters', 'modulabs', 'seoulaihub', 'moducon', 'luma', 'majorconf',
+            'modulabs', 'seoulaihub', 'moducon', 'luma', 'majorconf',
         ])
 
     def test_exact_community_hosts_only(self):

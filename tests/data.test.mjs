@@ -31,6 +31,17 @@ test('loadBoardData: DACON은 제외하고 원본과 다른 출처 오류는 보
   }
 });
 
+test('loadBoardData: 수집을 중단한 지피터스도 DACON처럼 항목·출처 상태를 제외한다', async () => {
+  const body = { ...good, sources: [src({ id: 'gpters', status: 'error' }), src({ id: 'wevity' })], items: [makeItem({ id: 'old', sourceId: 'gpters' }), makeItem({ id: 'keep', sourceId: 'wevity' })] };
+  const data = await loadBoardData(fakeFetch({
+    'data/opportunities.json': { body },
+    'data/ingest-status.json': { body: { sources: [src({ id: 'gpters', status: 'error' })] } },
+  }));
+  assert.deepEqual(data.items.map((i) => i.id), ['keep']);
+  assert.deepEqual(data.sources.map((s) => s.id), ['wevity']);
+  assert.equal(data.dropped, 0);
+});
+
 test('loadBoardData: 상태 파일에만 남은 DACON도 제외한다', async () => {
   const data = await loadBoardData(fakeFetch({
     'data/opportunities.json': { body: good },

@@ -63,6 +63,12 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: gh api --method POST "repos/${GH_REPO}/pages/builds"
 
+      # 일부 출처만 실패하면 위 단계는 성공으로 끝나 사이트를 열어 봐야 실패를 알 수 있었다(2026-11-28~30 지피터스 3일).
+      # 같은 출처가 2회 연속(마지막 성공 후 36시간 이상) 실패하면 실행을 실패로 표시해 GitHub 실패 메일로 알린다.
+      - name: Check persistent source failures
+        if: always() && steps.collect.outputs.exit_code == '0'
+        run: python tools/check_source_health.py
+
       - name: Fail if collector failed
         if: always() && steps.collect.outcome == 'failure'
         run: |
