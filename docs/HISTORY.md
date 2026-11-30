@@ -307,5 +307,5 @@
 - 원인: 지피터스 사이트 보안(Cloudflare)이 GitHub 수집 서버의 글 페이지 요청을 막음. 근거 ① 11-28·29·30 예약 수집 모두 그날 가장 최신 글(첫 글 요청)에서 403 ② 같은 날 로컬 PC에서 같은 Fetcher·UA로 sitemap 21개와 최신 글 8개가 모두 200 ③ 로컬 전체 dry-run에서 gpters 포함 17출처 모두 ok(뉴스레터 8건·공식 확인 1건). 사이트맵·robots는 수집 서버에서도 읽혔다. 한계: GitHub 서버에서 8개 글이 모두 막혔는지는 첫 실패만 기록돼 확인하지 못했다.
 - 사용자 결정: DACON처럼 수집 중단. 막은 요청을 우회하지 않는다. 3주간 지피터스로 찾은 행사는 1건(SKT 군것질마켓, 이미 마감)이었다.
 - 변경: 기본 레지스트리에서 gpters 제외(어댑터·테스트 보존), 화면 로더의 중단 출처 목록 `RETIRED_SOURCES = dacon, gpters`. 원본 JSON 수정 없음.
-- 재발 방지: 출처 일부 실패는 workflow가 성공으로 끝나 사이트를 열어야 알 수 있었다(이번 3일, NVIDIA 10월 6일·11월 5일). `collectors/opportunities/health.py`+`tools/check_source_health.py`를 추가해 같은 출처가 마지막 성공 후 36시간 이상 실패(=2회 연속)면 workflow를 실패로 표시하고 GitHub 실패 메일로 알린다. 지난 기록 재생: 11-27·11-28 exit 0, 11-29·11-30 exit 1(gpters).
+- 재발 방지: 출처 일부 실패는 workflow가 성공으로 끝나 사이트를 열어야 알 수 있었다(이번 3일, NVIDIA 10월 6일·11월 5일). `collectors/opportunities/health.py`+`tools/check_source_health.py`를 추가해 수집 전 직전 `ingest-status.json`을 남겨 두고, 같은 출처가 직전·이번 실행 모두 실패면 workflow를 실패로 표시해 GitHub 실패 메일로 알린다(첫 실패·새 출처는 알리지 않음). 처음엔 "마지막 성공 후 36시간"으로 만들었으나 Codex 리뷰 MEDIUM 2건(같은 날 수동 재실행의 연속 실패 누락, 예약 하루 누락 시 첫 실패에 알림)으로 직전 상태 비교로 바꿨다.
 - 검증: 재현 테스트 먼저 추가(레지스트리·로더·연속 실패 3곳 실패 확인) → Python 375·Node 123 통과, offline 계약 517건 통과.

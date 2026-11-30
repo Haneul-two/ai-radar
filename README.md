@@ -110,7 +110,7 @@ collectors/opportunities/   수집 파이프라인
 
 ## 자동 업데이트
 
-`.github/workflows/update.yml`은 하루 1회(09:00 KST, cron `0 0 * * *`) 실행되며(수집 step 제한 18분·job 25분), 저장소 변수 `ENABLE_OPPORTUNITY_UPDATES == 'true'`일 때만 동작합니다. 이 변수는 실제로 `true`로 설정돼 활성화됐고, 첫 실행은 수동 `workflow_dispatch`(run 38190817956, 성공)였습니다. 예약(`schedule`) 실행은 run 38352906516(2026-10-13T05:44:01Z)과 38508066853(2026-10-14T03:47:32Z)이 success로 확인됐습니다. cron 설정은 UTC 00:00(KST 09:00)이지만 실제 실행 시각은 위와 같이 지연되므로 정시 실행이라고 단정하지 않습니다. 수집기가 전부 실패(종료 코드 1)해도 tests 통과 후 `ingest-status.json`의 실패 상태를 commit하고 마지막에 workflow를 실패로 표시합니다. 기존 데이터 손상(종료 코드 2)은 commit하지 않습니다. 같은 출처가 2회 연속(마지막 성공 후 36시간 이상) 실패하면 `tools/check_source_health.py`가 workflow를 실패로 표시해 GitHub 실패 메일로 알립니다. 하루짜리 일시 오류는 알리지 않습니다.
+`.github/workflows/update.yml`은 하루 1회(09:00 KST, cron `0 0 * * *`) 실행되며(수집 step 제한 18분·job 25분), 저장소 변수 `ENABLE_OPPORTUNITY_UPDATES == 'true'`일 때만 동작합니다. 이 변수는 실제로 `true`로 설정돼 활성화됐고, 첫 실행은 수동 `workflow_dispatch`(run 38190817956, 성공)였습니다. 예약(`schedule`) 실행은 run 38352906516(2026-10-13T05:44:01Z)과 38508066853(2026-10-14T03:47:32Z)이 success로 확인됐습니다. cron 설정은 UTC 00:00(KST 09:00)이지만 실제 실행 시각은 위와 같이 지연되므로 정시 실행이라고 단정하지 않습니다. 수집기가 전부 실패(종료 코드 1)해도 tests 통과 후 `ingest-status.json`의 실패 상태를 commit하고 마지막에 workflow를 실패로 표시합니다. 기존 데이터 손상(종료 코드 2)은 commit하지 않습니다. 같은 출처가 직전 실행과 이번 실행에서 연속 실패하면 `tools/check_source_health.py`가 workflow를 실패로 표시해 GitHub 실패 메일로 알립니다. 하루짜리 일시 오류는 알리지 않습니다.
 
 `GITHUB_TOKEN`으로 push한 commit은 branch 기반 Pages build를 자동으로 실행하지 않습니다. 그래서 commit 직후 `pages: write` 권한으로 Pages API(`POST /repos/{owner}/{repo}/pages/builds`)를 호출해 최신 master의 재빌드를 명시적으로 요청합니다(종료 코드 2에서는 실행하지 않음). 첫 수동 실행에서 이 API 재빌드가 실제로 작동했고 Pages 최신 빌드가 데이터 커밋 2427883과 일치했습니다.
 
