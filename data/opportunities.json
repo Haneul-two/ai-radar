@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T13:54:44Z",
-  "lastAttemptAt": "2026-12-11T13:54:44Z",
+  "updatedAt": "2026-12-12T13:52:39Z",
+  "lastAttemptAt": "2026-12-12T13:52:39Z",
   "sources": [
     {
       "id": "devpost",
       "name": "Devpost",
       "url": "https://devpost.com/hackathons",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
-      "itemCount": 51,
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
+      "itemCount": 53,
       "message": "후보 20건 중 18건 사용, 한국 참가 근거/마감 미확인 2건 제외, 조회 실패 0건"
     },
     {
@@ -18,18 +18,18 @@
       "name": "위비티",
       "url": "https://www.wevity.com/?c=find&s=1&gub=1",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
-      "itemCount": 190,
-      "message": "AI 관련 후보 39건(6페이지까지 확인) 중 39건 사용, 상세 조회 실패 0건 (목록 마감 확인 3건)"
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
+      "itemCount": 193,
+      "message": "AI 관련 후보 40건(6페이지까지 확인) 중 40건 사용, 상세 조회 실패 0건 (목록 마감 확인 2건)"
     },
     {
       "id": "aisummit",
       "name": "AI Summit Seoul",
       "url": "https://www.aisummit.co.kr/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 1,
       "message": "노출 행사 2027년 2027-08-11~2027-08-13. 경고: 페이지 title은 2026년 표기, 본문 노출 행사(2027) 기준 사용"
     },
@@ -38,8 +38,8 @@
       "name": "서초 AI 페스타",
       "url": "https://seochoai.kr/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 1,
       "message": "행사 2026-10-17~2026-10-17 서초문화예술공원"
     },
@@ -48,8 +48,8 @@
       "name": "NVIDIA AI Day Seoul",
       "url": "https://www.nvidia.com/ko-kr/ai-days/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 1,
       "message": "2026 행사 종료, 공식 페이지가 다시 보기로 바뀜. 다음 일정 공지 전까지 0건"
     },
@@ -58,8 +58,8 @@
       "name": "AI FESTA",
       "url": "https://www.aifesta.kr/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 1,
       "message": "행사 2026-10-06~2026-10-08 코엑스 C홀"
     },
@@ -68,28 +68,28 @@
       "name": "콘테스트코리아",
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 72,
-      "message": "AI 활성 후보 32건(15페이지 확인) 중 32건 사용, 상세 조회·검증 실패 0건 (목록 마감 확인 1건)"
+      "message": "AI 활성 후보 32건(15페이지 확인) 중 32건 사용, 상세 조회·검증 실패 0건"
     },
     {
       "id": "devevent",
       "name": "Dev-Event",
       "url": "https://github.com/brave-people/Dev-Event",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 144,
-      "message": "월별 항목 62건 중 AI 진행·예정 26건 사용(비AI·지난 행사·날짜 미확정·비HTTPS 링크·해외 오프라인 제외 36건)"
+      "message": "월별 항목 62건 중 AI 진행·예정 23건 사용(비AI·지난 행사·날짜 미확정·비HTTPS 링크·해외 오프라인 제외 39건)"
     },
     {
       "id": "aiexpo",
       "name": "AI EXPO KOREA",
       "url": "https://aiexpo.co.kr/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 1,
       "message": "행사 2027-04-14~2027-04-16 서울 COEX 1층 Hall A"
     },
@@ -98,8 +98,8 @@
       "name": "LOTTE AX CHALLENGE",
       "url": "https://lotteaxchallenge.com/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 0,
       "message": "예선 2026-10-28~2026-11-04T23:59:59+09:00, 본선 2026-11-24~2026-11-25"
     },
@@ -108,18 +108,18 @@
       "name": "링커리어",
       "url": "https://linkareer.com/list/contest",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
-      "itemCount": 73,
-      "message": "AI 후보 53건(19페이지 확인) 중 53건 사용, 조기 마감 0건, 상세 조회·검증 실패 0건"
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
+      "itemCount": 72,
+      "message": "AI 후보 50건(18페이지 확인) 중 50건 사용, 조기 마감 0건, 상세 조회·검증 실패 0건"
     },
     {
       "id": "modulabs",
       "name": "모두의연구소",
       "url": "https://biz.modulabs.co.kr/event",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 6,
       "message": "목록 1페이지·상세 8건 확인, 8건 사용, 제외 0건, 실패 0건 (목록 최대 1페이지·상세 최대 20건)"
     },
@@ -128,8 +128,8 @@
       "name": "서울 AI 허브",
       "url": "https://seoulaihub.kr/board/board_basic/board_list.asp?scrID=0000000170&pageNum=4&subNum=1&ssubNum=1",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 6,
       "message": "공지 3페이지, 후보 9건 중 개인 참가·일정 확인 6건, 상세 조회·검증 실패 0건"
     },
@@ -138,8 +138,8 @@
       "name": "모두콘",
       "url": "https://moducon.modulabs.co.kr/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 1,
       "message": "행사 2026-12-12~2026-12-12 이화여자대학교 ECC"
     },
@@ -148,9 +148,9 @@
       "name": "루마(Luma)",
       "url": "https://luma.com/seoul",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
-      "itemCount": 24,
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
+      "itemCount": 25,
       "message": "피드 10개 중 10개 확인, 국내 AI 일정 8건 중 8건 사용, 형식 오류 0건 (상한 80건)"
     },
     {
@@ -158,10 +158,10 @@
       "name": "주요 AI 학회(ccfddl)",
       "url": "https://ccfddl.com/",
       "status": "ok",
-      "checkedAt": "2026-12-11T13:54:44Z",
-      "lastSuccessAt": "2026-12-11T13:54:44Z",
+      "checkedAt": "2026-12-12T13:52:39Z",
+      "lastSuccessAt": "2026-12-12T13:52:39Z",
       "itemCount": 9,
-      "message": "학회 11곳 중 11곳 확인, 예정 회차 9건, 날짜 표기 해석 불가 0건"
+      "message": "학회 11곳 중 11곳 확인, 예정 회차 8건, 날짜 표기 해석 불가 0건"
     }
   ],
   "items": [
@@ -192,7 +192,7 @@
       "sourceUrl": "https://frontier26.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-24 23:45 (UTC-05:00), 서울 기준 2026-12-25 13:45",
       "sourceStatus": "open",
       "stale": false
@@ -316,7 +316,7 @@
       "sourceUrl": "https://ai-agents-founders-hetic-26.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-18 17:00 (UTC-05:00), 서울 기준 2026-12-19 07:00",
       "sourceStatus": "open",
       "stale": false
@@ -348,7 +348,7 @@
       "sourceUrl": "https://ml-build-challenge-4.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-16 02:45 (UTC-05:00), 서울 기준 2026-12-16 16:45",
       "sourceStatus": "open",
       "stale": false
@@ -476,7 +476,7 @@
       "sourceUrl": "https://slayy-hacks.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-25 17:00 (UTC-05:00), 서울 기준 2026-12-26 07:00",
       "sourceStatus": "open",
       "stale": false
@@ -572,7 +572,7 @@
       "sourceUrl": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-31 10:15 (UTC-05:00), 서울 기준 2027-01-01 00:15",
       "sourceStatus": "open",
       "stale": false
@@ -642,6 +642,38 @@
       "stale": true
     },
     {
+      "id": "devpost-4eb05b00229a",
+      "kind": "hackathon",
+      "title": "AI Sprouts Winter Hackathon",
+      "organizer": "AI Sprouts",
+      "description": "Build an AI gift-finder web app where three arguing elves and Santa pick gifts. AI Sprouts hosts this beginner hackathon with kickoff, mentors, and demos to get you coding fast.",
+      "tags": [
+        "AI",
+        "Beginner Friendly",
+        "Web"
+      ],
+      "mode": "online",
+      "region": "해외 온라인",
+      "country": "GLOBAL",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-14",
+      "registrationStartDate": null,
+      "deadlineDate": "2026-12-14",
+      "deadlineAt": "2026-12-13T20:00:00-05:00",
+      "eligibility": "Ages 13+ only Students only Companies/professional organizations excluded from participation All countries/territories, excluding standard exceptions (Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia)",
+      "eligibilityVerified": true,
+      "fee": "확인 필요",
+      "prize": "$100",
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "sourceUrl": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "sourceId": "devpost",
+      "sourceName": "Devpost",
+      "verifiedAt": "2026-12-12T13:52:39Z",
+      "dateNote": "원문 마감 2026-12-13 20:00 (UTC-05:00), 서울 기준 2026-12-14 10:00",
+      "sourceStatus": "open",
+      "stale": false
+    },
+    {
       "id": "devpost-52fc46fc66c5",
       "kind": "hackathon",
       "title": "EthnoHack",
@@ -700,7 +732,7 @@
       "sourceUrl": "https://genhacks-open.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-26 17:00 (UTC-05:00), 서울 기준 2026-12-27 07:00",
       "sourceStatus": "open",
       "stale": false
@@ -924,7 +956,7 @@
       "sourceUrl": "https://hackthefashion-global-26.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-31 17:00 (UTC-05:00), 서울 기준 2027-01-01 07:00",
       "sourceStatus": "open",
       "stale": false
@@ -959,7 +991,7 @@
       "verifiedAt": "2026-12-11T13:54:44Z",
       "dateNote": "원문 마감 2026-12-11 15:00 (UTC-05:00), 서울 기준 2026-12-12 05:00",
       "sourceStatus": "open",
-      "stale": false
+      "stale": true
     },
     {
       "id": "devpost-7f5025fe12a8",
@@ -1052,7 +1084,7 @@
       "sourceUrl": "https://build4all.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-12 23:00 (UTC-05:00), 서울 기준 2026-12-13 13:00",
       "sourceStatus": "open",
       "stale": false
@@ -1084,7 +1116,7 @@
       "sourceUrl": "https://ai-in-finance-investing.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2027-01-10 23:45 (UTC-05:00), 서울 기준 2027-01-11 13:45",
       "sourceStatus": "open",
       "stale": false
@@ -1148,7 +1180,7 @@
       "sourceUrl": "https://code-for-humanity.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2027-01-15 07:00 (UTC-05:00), 서울 기준 2027-01-15 21:00",
       "sourceStatus": "open",
       "stale": false
@@ -1183,7 +1215,7 @@
       "verifiedAt": "2026-12-11T13:54:44Z",
       "dateNote": "원문 마감 2026-12-11 21:00 (UTC-05:00), 서울 기준 2026-12-12 11:00",
       "sourceStatus": "open",
-      "stale": false
+      "stale": true
     },
     {
       "id": "devpost-9532cef52059",
@@ -1276,7 +1308,7 @@
       "sourceUrl": "https://cloud9.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2027-01-12 14:00 (UTC-05:00), 서울 기준 2027-01-13 04:00",
       "sourceStatus": "open",
       "stale": false
@@ -1308,7 +1340,7 @@
       "sourceUrl": "https://constructed-2026.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2026-12-29 00:45 (UTC-05:00), 서울 기준 2026-12-29 14:45",
       "sourceStatus": "open",
       "stale": false
@@ -1434,7 +1466,7 @@
       "sourceUrl": "https://twilio.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2027-01-25 20:00 (UTC-05:00), 서울 기준 2027-01-26 10:00",
       "sourceStatus": "open",
       "stale": false
@@ -1530,7 +1562,7 @@
       "sourceUrl": "https://pico-space-program.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2027-02-01 15:00 (UTC-05:00), 서울 기준 2027-02-02 05:00",
       "sourceStatus": "open",
       "stale": false
@@ -1600,6 +1632,38 @@
       "stale": true
     },
     {
+      "id": "devpost-e31174995035",
+      "kind": "hackathon",
+      "title": "Global AI and Robotics Hackathon 2026",
+      "organizer": "IEEE RAS Studendent Branch at COMSAT ATD",
+      "description": "A Global Student Challenge in Machine Learning & Autonomous Robotics.",
+      "tags": [
+        "AI",
+        "Robotic Process Automation",
+        "Beginner Friendly"
+      ],
+      "mode": "online",
+      "region": "해외 온라인",
+      "country": "GLOBAL",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "registrationStartDate": null,
+      "deadlineDate": "2026-12-13",
+      "deadlineAt": "2026-12-13T02:00:00-05:00",
+      "eligibility": "Above legal age of majority in country of residence Students only Companies/professional organizations excluded from participation All countries/territories, excluding standard exceptions (Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia)",
+      "eligibilityVerified": true,
+      "fee": "확인 필요",
+      "prize": null,
+      "url": "https://aimlhacktathon2026.devpost.com/",
+      "sourceUrl": "https://aimlhacktathon2026.devpost.com/",
+      "sourceId": "devpost",
+      "sourceName": "Devpost",
+      "verifiedAt": "2026-12-12T13:52:39Z",
+      "dateNote": "원문 마감 2026-12-13 02:00 (UTC-05:00), 서울 기준 2026-12-13 16:00",
+      "sourceStatus": "open",
+      "stale": false
+    },
+    {
       "id": "devpost-e35ac7cbce29",
       "kind": "hackathon",
       "title": "AGENTRA 2K26",
@@ -1626,7 +1690,7 @@
       "sourceUrl": "https://agentra-2k26.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2027-02-12 12:30 (UTC-05:00), 서울 기준 2027-02-13 02:30",
       "sourceStatus": "open",
       "stale": false
@@ -1690,7 +1754,7 @@
       "sourceUrl": "https://cognizant-agenticweb.devpost.com/",
       "sourceId": "devpost",
       "sourceName": "Devpost",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "원문 마감 2027-01-11 11:00 (UTC-05:00), 서울 기준 2027-01-12 01:00",
       "sourceStatus": "open",
       "stale": false
@@ -1845,7 +1909,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112319",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -1905,7 +1969,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112505",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -2027,7 +2091,7 @@
       "sourceName": "위비티",
       "verifiedAt": "2026-12-11T13:54:44Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
-      "sourceStatus": "open",
+      "sourceStatus": "closed",
       "stale": false
     },
     {
@@ -2475,7 +2539,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112682",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -2625,7 +2689,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112696",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -2715,7 +2779,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112723",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -2805,7 +2869,37 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112616",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
+      "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
+      "sourceStatus": "open",
+      "stale": false
+    },
+    {
+      "id": "wevity-2e209d053748",
+      "kind": "contest",
+      "title": "2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
+      "organizer": "진도군",
+      "description": "공모주제 : 진도신비의바닷길과 관련된 자유 주제",
+      "tags": [
+        "AI"
+      ],
+      "mode": "unknown",
+      "region": "미정",
+      "country": "KR",
+      "startDate": null,
+      "endDate": null,
+      "registrationStartDate": "2026-12-09",
+      "deadlineDate": "2027-02-28",
+      "deadlineAt": null,
+      "eligibility": "제한없음",
+      "eligibilityVerified": true,
+      "fee": "확인 필요",
+      "prize": "총 1천만원이하 / 1등 150만원",
+      "url": "https://www.jindo.go.kr/home/main.cs",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112816",
+      "sourceId": "wevity",
+      "sourceName": "위비티",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -2925,7 +3019,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112705",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -3285,7 +3379,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112805",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -3405,7 +3499,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112785",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -3465,7 +3559,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112714",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "unknown",
       "stale": false
@@ -3495,7 +3589,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112766",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -3615,7 +3709,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112277",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -3735,7 +3829,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111800",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -3825,7 +3919,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112589",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -3857,7 +3951,7 @@
       "sourceName": "위비티",
       "verifiedAt": "2026-12-11T13:54:44Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
-      "sourceStatus": "open",
+      "sourceStatus": "closed",
       "stale": false
     },
     {
@@ -3885,7 +3979,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112021",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -3975,7 +4069,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112299",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -4125,7 +4219,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112295",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -4215,7 +4309,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112675",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -4425,7 +4519,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111713",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -4545,7 +4639,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112629",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -4755,7 +4849,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112528",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -5055,7 +5149,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111065",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -5205,7 +5299,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112732",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -5265,7 +5359,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112817",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -5505,7 +5599,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112660",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -5595,7 +5689,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111222",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -5625,7 +5719,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=111812",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -5775,7 +5869,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112343",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -5895,7 +5989,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112285",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -6045,7 +6139,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112508",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -6075,7 +6169,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112632",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -6501,6 +6595,36 @@
       "stale": false
     },
     {
+      "id": "wevity-d9da3254f450",
+      "kind": "contest",
+      "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
+      "organizer": "무신사스튜디오",
+      "description": "총상금 350만원 | 수상작은 무신사 옥외 전광판·홈페이지·공식 SNS에 공개됩니다",
+      "tags": [
+        "AI"
+      ],
+      "mode": "online",
+      "region": "국내 온라인",
+      "country": "KR",
+      "startDate": null,
+      "endDate": null,
+      "registrationStartDate": "2026-12-14",
+      "deadlineDate": "2027-01-15",
+      "deadlineAt": "2027-01-15T23:59:00+09:00",
+      "eligibility": "대학생",
+      "eligibilityVerified": true,
+      "fee": "확인 필요",
+      "prize": "총 1천만원이하 / 1등 200만원",
+      "url": "https://buly.kr/615NGYP",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112853",
+      "sourceId": "wevity",
+      "sourceName": "위비티",
+      "verifiedAt": "2026-12-12T13:52:39Z",
+      "dateNote": "마감 시각은 위비티 상세 본문 기준",
+      "sourceStatus": "unknown",
+      "stale": false
+    },
+    {
       "id": "wevity-da3040fbba5d",
       "kind": "contest",
       "title": "제1회 Daum AI 숏드라마 시나리오 공모전 (내용 수정)",
@@ -6675,7 +6799,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112627",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -6921,6 +7045,36 @@
       "stale": false
     },
     {
+      "id": "wevity-eac6eb0d2691",
+      "kind": "contest",
+      "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
+      "organizer": "베이글코드",
+      "description": "2026년 12월 7일 ~ 2026년 12월 20일",
+      "tags": [
+        "AI"
+      ],
+      "mode": "unknown",
+      "region": "미정",
+      "country": "KR",
+      "startDate": null,
+      "endDate": null,
+      "registrationStartDate": "2026-12-07",
+      "deadlineDate": "2026-12-20",
+      "deadlineAt": null,
+      "eligibility": "기타",
+      "eligibilityVerified": true,
+      "fee": "확인 필요",
+      "prize": "총 3천만원~1천만원 / 1등 500만원",
+      "url": "https://bageljam-campus.bagelcode.ai/snu-2027",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112810",
+      "sourceId": "wevity",
+      "sourceName": "위비티",
+      "verifiedAt": "2026-12-12T13:52:39Z",
+      "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
+      "sourceStatus": "open",
+      "stale": false
+    },
+    {
       "id": "wevity-ec8883022b31",
       "kind": "contest",
       "title": "2026 경산시 AI 미디어 콘텐츠 공모전",
@@ -7035,7 +7189,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=110817",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -7125,7 +7279,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112066",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -7335,7 +7489,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112685",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -7365,7 +7519,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112755",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "마감 시각은 위비티 상세 본문 기준",
       "sourceStatus": "open",
       "stale": false
@@ -7425,7 +7579,7 @@
       "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112736",
       "sourceId": "wevity",
       "sourceName": "위비티",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -7517,7 +7671,7 @@
       "sourceUrl": "https://www.aisummit.co.kr/",
       "sourceId": "aisummit",
       "sourceName": "AI Summit Seoul",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "컨퍼런스 2027-08-11~12; EXPO 2027-08-11~13 (공식 사이트 노출 기준). 접수 마감과 참가비는 공식 사이트에서 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -7549,7 +7703,7 @@
       "sourceUrl": "https://seochoai.kr/",
       "sourceId": "seocho",
       "sourceName": "서초 AI 페스타",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 10:00~18:00 (공식 사이트 기준). 일부 프로그램은 별도 사전예약이 있어 프로그램별 신청 상태는 공식 사이트에서 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -7616,7 +7770,7 @@
       "sourceUrl": "https://www.aifesta.kr/",
       "sourceId": "aifesta",
       "sourceName": "AI FESTA",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 2026-10-06 10:00 ~ 2026-10-08 16:00 (공식 사이트 기준). 참가비와 신청 마감은 공식 사이트에서 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -7833,7 +7987,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -8050,7 +8204,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612010037",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -8329,7 +8483,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030015",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -8360,7 +8514,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611270022",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -8484,7 +8638,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611260042",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -8546,7 +8700,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611160001",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -8732,7 +8886,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612020034",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -8856,7 +9010,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010009",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -9073,7 +9227,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611250017",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -9228,7 +9382,7 @@
       "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611240003",
       "sourceId": "contestkorea",
       "sourceName": "콘테스트코리아",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "날짜만 제공(시각 미확인, 접수기간 원문 기준)",
       "sourceStatus": "open",
       "stale": false
@@ -10005,7 +10159,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 02(수) 20:00 ~ 12. 15(화) 16:00 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -10284,7 +10438,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 11. 26(목) ~ 12. 16(수) 14:00 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -10378,7 +10532,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 12. 16(수) 19:00 ~ 12. 16(수) 20:00 (Dev-Event 목록 표기). 접수 마감·자격은 행사 페이지에서 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -10502,7 +10656,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 07(월) ~ 12. 18(금) (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -10533,7 +10687,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 11. 30(월) ~ 12. 14(월) 23:59 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -10597,7 +10751,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 10. 26(월) 10:00 ~ 12. 21(월) 10:00 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -11002,7 +11156,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#27년-1월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 11. 16(월) ~ 01. 10(일) (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -11189,7 +11343,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 12. 23(수) 19:00 ~ 12. 23(수) 21:30 (Dev-Event 목록 표기). 접수 마감·자격은 행사 페이지에서 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -11314,7 +11468,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#27년-3월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 04(금) 14:00 ~ 03. 25(목) 23:30 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -11376,7 +11530,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 02(수) 17:00 ~ 12. 15(화) 23:59 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -12218,7 +12372,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 02(수) 10:00 ~ 12. 27(일) 11:59 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -12249,7 +12403,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#27년-1월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 02(수) 10:00 ~ 01. 04(월) 10:00 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -12405,7 +12559,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 02(수) 17:00 ~ 12. 19(토) 23:59 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -12841,7 +12995,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 12. 12(토) 14:00 ~ 12. 12(토) 15:30 (Dev-Event 목록 표기). 접수 마감·자격은 행사 페이지에서 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -13030,7 +13184,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 12. 21(월) 16:00 ~ 12. 21(월) 20:00 (Dev-Event 목록 표기). 접수 마감·자격은 행사 페이지에서 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -13185,7 +13339,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 11. 24(화) ~ 12. 13(일) (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -13499,7 +13653,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 11. 26(목) ~ 12. 15(화) 14:00 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -13562,7 +13716,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 01(화) ~ 12. 20(일) 23:59 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -13593,7 +13747,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 12. 01(화) 23:17 ~ 12. 21(월) 20:00 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -13656,7 +13810,7 @@
       "sourceUrl": "https://github.com/brave-people/Dev-Event#26년-12월",
       "sourceId": "devevent",
       "sourceName": "Dev-Event",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "접수 09. 07(월) ~ 12. 31(목) 23:59 (Dev-Event 목록 표기, 날짜만 사용). 자격·참가비·접수 방법은 행사 페이지에서 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -14374,7 +14528,7 @@
       "sourceUrl": "https://aiexpo.co.kr/%ec%a0%84%ec%8b%9c%ed%9a%8c-%ea%b0%9c%ec%9a%94/",
       "sourceId": "aiexpo",
       "sourceName": "AI EXPO KOREA",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 전시회 개요의 개최 기간 기준. 사전등록·참관 자격과 참가비는 공식 사이트에서 확인 필요 (공식 안내: B2B 전문 전시회)",
       "sourceStatus": "unknown",
       "stale": false
@@ -14436,7 +14590,7 @@
       "sourceUrl": "https://linkareer.com/activity/358358",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -14626,7 +14780,7 @@
       "sourceUrl": "https://linkareer.com/activity/368880",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -14658,7 +14812,7 @@
       "sourceUrl": "https://linkareer.com/activity/368498",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -14727,38 +14881,6 @@
       "stale": false
     },
     {
-      "id": "linkareer-2407da495d8e",
-      "kind": "contest",
-      "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
-      "organizer": "베이글코드",
-      "description": "링커리어에 등록된 공모전. 분야: 과학/공학/기술/IT, 기타",
-      "tags": [
-        "AI",
-        "과학/공학/기술/IT",
-        "기타"
-      ],
-      "mode": "unknown",
-      "region": "미정",
-      "country": "KR",
-      "startDate": null,
-      "endDate": null,
-      "registrationStartDate": "2026-12-08",
-      "deadlineDate": "2026-12-20",
-      "deadlineAt": "2026-12-20T23:59:59.999+09:00",
-      "eligibility": "대학생, 직장인/일반인",
-      "eligibilityVerified": true,
-      "fee": "확인 필요",
-      "prize": "총 상금 1,100만원",
-      "url": "https://linkareer.com/activity/370690",
-      "sourceUrl": "https://linkareer.com/activity/370690",
-      "sourceId": "linkareer",
-      "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
-      "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
-      "sourceStatus": "open",
-      "stale": false
-    },
-    {
       "id": "linkareer-255b33f70e7c",
       "kind": "contest",
       "title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
@@ -14784,7 +14906,7 @@
       "sourceUrl": "https://linkareer.com/activity/363775",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -14911,7 +15033,7 @@
       "sourceUrl": "https://linkareer.com/activity/368058",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -14973,7 +15095,7 @@
       "sourceUrl": "https://linkareer.com/activity/365596",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15036,7 +15158,7 @@
       "sourceUrl": "https://linkareer.com/activity/363354",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15258,7 +15380,7 @@
       "sourceUrl": "https://linkareer.com/activity/367347",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15290,7 +15412,7 @@
       "sourceUrl": "https://linkareer.com/activity/360253",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15321,7 +15443,7 @@
       "sourceUrl": "https://linkareer.com/activity/362992",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15417,7 +15539,7 @@
       "sourceUrl": "https://linkareer.com/activity/355997",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15702,7 +15824,7 @@
       "sourceUrl": "https://linkareer.com/activity/366884",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15733,7 +15855,7 @@
       "sourceUrl": "https://linkareer.com/activity/367212",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15796,7 +15918,7 @@
       "sourceUrl": "https://linkareer.com/activity/370102",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -15890,7 +16012,7 @@
       "sourceUrl": "https://linkareer.com/activity/368792",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16017,7 +16139,7 @@
       "sourceUrl": "https://linkareer.com/activity/367572",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16080,7 +16202,7 @@
       "sourceUrl": "https://linkareer.com/activity/366078",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16112,7 +16234,7 @@
       "sourceUrl": "https://linkareer.com/activity/367363",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16143,7 +16265,7 @@
       "sourceUrl": "https://linkareer.com/activity/365707",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16237,7 +16359,7 @@
       "sourceUrl": "https://linkareer.com/activity/370697",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16269,7 +16391,7 @@
       "sourceUrl": "https://linkareer.com/activity/359442",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16459,7 +16581,7 @@
       "sourceUrl": "https://linkareer.com/activity/368742",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16491,7 +16613,7 @@
       "sourceUrl": "https://linkareer.com/activity/367844",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16617,7 +16739,7 @@
       "sourceUrl": "https://linkareer.com/activity/363343",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16649,7 +16771,7 @@
       "sourceUrl": "https://linkareer.com/activity/368794",
       "sourceId": "linkareer",
       "sourceName": "링커리어",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "링커리어 등록 접수 기간 기준. 세부 일정은 공고 원문 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16710,7 +16832,7 @@
       "sourceUrl": "https://biz.modulabs.co.kr/event/570",
       "sourceId": "modulabs",
       "sourceName": "모두의연구소",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 2026-11-27 14:00 ~ 2026-11-27 18:00 (한국 시각). 접수 마감·참가 조건 확인 필요",
       "sourceStatus": "open",
       "stale": false
@@ -16740,7 +16862,7 @@
       "sourceUrl": "https://biz.modulabs.co.kr/event/501",
       "sourceId": "modulabs",
       "sourceName": "모두의연구소",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 2026-10-22 19:00 ~ 2026-10-22 21:00 (한국 시각). 접수 마감·참가 조건 확인 필요",
       "sourceStatus": "closed",
       "stale": false
@@ -16770,7 +16892,7 @@
       "sourceUrl": "https://biz.modulabs.co.kr/event/572",
       "sourceId": "modulabs",
       "sourceName": "모두의연구소",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 2026-11-10 19:00 ~ 2026-11-10 21:00 (한국 시각). 접수 마감·참가 조건 확인 필요",
       "sourceStatus": "closed",
       "stale": false
@@ -16800,7 +16922,7 @@
       "sourceUrl": "https://biz.modulabs.co.kr/event/502",
       "sourceId": "modulabs",
       "sourceName": "모두의연구소",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 2026-10-15 13:00 ~ 2026-10-16 18:00 (한국 시각). 접수 마감·참가 조건 확인 필요",
       "sourceStatus": "closed",
       "stale": false
@@ -16830,7 +16952,7 @@
       "sourceUrl": "https://biz.modulabs.co.kr/event/500",
       "sourceId": "modulabs",
       "sourceName": "모두의연구소",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 2026-10-15 19:00 ~ 2026-10-15 21:00 (한국 시각). 접수 마감·참가 조건 확인 필요",
       "sourceStatus": "closed",
       "stale": false
@@ -16860,7 +16982,7 @@
       "sourceUrl": "https://biz.modulabs.co.kr/event/571",
       "sourceId": "modulabs",
       "sourceName": "모두의연구소",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 2026-11-26 19:00 ~ 2026-11-26 21:00 (한국 시각). 접수 마감·참가 조건 확인 필요",
       "sourceStatus": "closed",
       "stale": false
@@ -16890,7 +17012,7 @@
       "sourceUrl": "https://seoulaihub.kr/board/board_basic/board_detail.asp?scrID=0000000170&pageNum=4&subNum=1&ssubNum=1&bd_num=00000001702026000063&act=view",
       "sourceId": "seoulaihub",
       "sourceName": "서울 AI 허브",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 공지 본문 행사 일시 기준. 접수 마감은 별도 표시하며 접수 상태는 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -16920,7 +17042,7 @@
       "sourceUrl": "https://seoulaihub.kr/board/board_basic/board_detail.asp?scrID=0000000170&pageNum=4&subNum=1&ssubNum=1&bd_num=00000001702026000059&act=view",
       "sourceId": "seoulaihub",
       "sourceName": "서울 AI 허브",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 공지 본문 행사 일시 기준. 접수 마감은 별도 표시하며 접수 상태는 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -16950,7 +17072,7 @@
       "sourceUrl": "https://seoulaihub.kr/board/board_basic/board_detail.asp?scrID=0000000170&pageNum=4&subNum=1&ssubNum=1&bd_num=00000001702026000057&act=view",
       "sourceId": "seoulaihub",
       "sourceName": "서울 AI 허브",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 공지 본문 행사 일시 기준. 접수 마감은 별도 표시하며 접수 상태는 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -16980,7 +17102,7 @@
       "sourceUrl": "https://seoulaihub.kr/board/board_basic/board_detail.asp?scrID=0000000170&pageNum=4&subNum=1&ssubNum=1&bd_num=00000001702026000056&act=view",
       "sourceId": "seoulaihub",
       "sourceName": "서울 AI 허브",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 공지 본문 행사 일시 기준. 접수 마감은 별도 표시하며 접수 상태는 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -17010,7 +17132,7 @@
       "sourceUrl": "https://seoulaihub.kr/board/board_basic/board_detail.asp?scrID=0000000170&pageNum=4&subNum=1&ssubNum=1&bd_num=00000001702026000058&act=view",
       "sourceId": "seoulaihub",
       "sourceName": "서울 AI 허브",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 공지 본문 행사 일시 기준. 접수 마감은 별도 표시하며 접수 상태는 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -17040,7 +17162,7 @@
       "sourceUrl": "https://seoulaihub.kr/board/board_basic/board_detail.asp?scrID=0000000170&pageNum=4&subNum=1&ssubNum=1&bd_num=00000001702026000050&act=view",
       "sourceId": "seoulaihub",
       "sourceName": "서울 AI 허브",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 공지 본문 행사 일시 기준. 접수 마감은 별도 표시하며 접수 상태는 확인 필요",
       "sourceStatus": "unknown",
       "stale": false
@@ -17072,8 +17194,39 @@
       "sourceUrl": "https://moducon.modulabs.co.kr/?edition=2026",
       "sourceId": "moducon",
       "sourceName": "모두콘",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "공식 개최 10:00~18:00 (공식 사이트 기준). 참가 신청 마감·참가비는 공식 사이트 확인 필요",
+      "sourceStatus": "unknown",
+      "stale": false
+    },
+    {
+      "id": "luma-003d62e74fe8",
+      "kind": "event",
+      "title": "Christmas Content Party",
+      "organizer": null,
+      "description": "Christmas Content Party",
+      "tags": [
+        "AI",
+        "루마"
+      ],
+      "mode": "offline",
+      "region": "국내 오프라인",
+      "country": "KR",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "registrationStartDate": null,
+      "deadlineDate": null,
+      "deadlineAt": null,
+      "eligibility": "확인 필요",
+      "eligibilityVerified": false,
+      "fee": "확인 필요",
+      "prize": null,
+      "url": "https://luma.com/ezc2za13",
+      "sourceUrl": "https://luma.com/ezc2za13",
+      "sourceId": "luma",
+      "sourceName": "루마(Luma)",
+      "verifiedAt": "2026-12-12T13:52:39Z",
+      "dateNote": "개최 2026-12-17 18:30 ~ 2026-12-17 21:00 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
     },
@@ -17165,7 +17318,7 @@
       "sourceUrl": "https://luma.com/d7pj0xzb",
       "sourceId": "luma",
       "sourceName": "루마(Luma)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 2026-12-19 13:00 ~ 2026-12-19 18:00 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17230,7 +17383,7 @@
       "verifiedAt": "2026-12-11T13:54:44Z",
       "dateNote": "개최 2026-12-12 14:00 ~ 2026-12-12 17:00 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
-      "stale": false
+      "stale": true
     },
     {
       "id": "luma-4a2489f80227",
@@ -17258,7 +17411,7 @@
       "sourceUrl": "https://luma.com/pdddatxb",
       "sourceId": "luma",
       "sourceName": "루마(Luma)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 2026-12-15 18:30 ~ 2026-12-15 21:30 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17475,7 +17628,7 @@
       "sourceUrl": "https://luma.com/1j9tw0oj",
       "sourceId": "luma",
       "sourceName": "루마(Luma)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 2026-12-14 12:30 ~ 2026-12-14 17:40 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17568,7 +17721,7 @@
       "sourceUrl": "https://luma.com/fooao3dk",
       "sourceId": "luma",
       "sourceName": "루마(Luma)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 2026-12-19 12:00 ~ 2026-12-19 16:00 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17630,7 +17783,7 @@
       "sourceUrl": "https://luma.com/channel-ktfe",
       "sourceId": "luma",
       "sourceName": "루마(Luma)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 2026-12-16 19:00 ~ 2026-12-16 21:30 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17723,7 +17876,7 @@
       "sourceUrl": "https://luma.com/buildp-hg5p",
       "sourceId": "luma",
       "sourceName": "루마(Luma)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 2026-12-21 18:00 ~ 2026-12-21 20:00 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17785,7 +17938,7 @@
       "sourceUrl": "https://luma.com/6n85kmom",
       "sourceId": "luma",
       "sourceName": "루마(Luma)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 2026-12-20 10:00 ~ 2026-12-20 20:00 (한국 시각, 루마 일정 기준). 신청 마감·참가 조건은 루마 페이지 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17848,7 +18001,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 February 16-23, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17880,7 +18033,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 August 20-22, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17944,7 +18097,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 April 26-28, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -17976,7 +18129,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 August 2-4, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -18008,7 +18161,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 October 5-7, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -18040,7 +18193,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 August 7-13, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -18072,7 +18225,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 June 1-5, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
@@ -18104,7 +18257,7 @@
       "sourceUrl": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml?edition=2027",
       "sourceId": "majorconf",
       "sourceName": "주요 AI 학회(ccfddl)",
-      "verifiedAt": "2026-12-11T13:54:44Z",
+      "verifiedAt": "2026-12-12T13:52:39Z",
       "dateNote": "개최 June 22-24, 2027 (현지 날짜, ccfddl 학회 일정 기준). 참가 등록 마감·참가비는 공식 사이트 확인",
       "sourceStatus": "unknown",
       "stale": false
