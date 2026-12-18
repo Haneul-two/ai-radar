@@ -310,3 +310,12 @@
 - 재발 방지: 출처 일부 실패는 workflow가 성공으로 끝나 사이트를 열어야 알 수 있었다(이번 3일, NVIDIA 10월 6일·11월 5일). `collectors/opportunities/health.py`+`tools/check_source_health.py`를 추가해 수집 전 직전 `ingest-status.json`을 남겨 두고, 같은 출처가 직전·이번 실행 모두 실패면 workflow를 실패로 표시해 GitHub 실패 메일로 알린다(첫 실패·새 출처는 알리지 않음). 처음엔 "마지막 성공 후 36시간"으로 만들었으나 Codex 리뷰 MEDIUM 2건(같은 날 수동 재실행의 연속 실패 누락, 예약 하루 누락 시 첫 실패에 알림)으로 직전 상태 비교로 바꿨다.
 - 검증: 재현 테스트 먼저 추가(레지스트리·로더·연속 실패 3곳 실패 확인) → Python 375·Node 123 통과, offline 계약 517건 통과.
 - 운영 배포 완료: PR #17 merge 26df647(CI python·node pass), 수동 수집 run 46375701286 success, 데이터 37c54a8과 Pages built 일치. 새 단계 로그 "직전 상태: 26df647"·"연속 실패 출처 0곳 / 전체 16곳". 공개 `ingest-status.json`(2026-11-30T07:41:56Z) 16출처 모두 ok·gpters 없음. 공개 실Edge 1440/390 실패 문구 없음·지피터스 표기 없음·카드 147·가로 넘침 없음·pageerror 0. Codex 2차 리뷰(MEDIUM 1·LOW 2) 반영 커밋 d04bb90은 재리뷰하지 않았다.
+
+## 2026-12-18. Devpost 수집 중단
+
+- 증상: 공개 보드에 "일부 출처(Devpost) 갱신에 실패". 예약 수집 run 49978948995(12-17)·50222694680(12-18)이 연속 실패 검사로 failure. 로그 `devpost 마지막 성공 2026-12-15T18:36:17Z · Devpost 상세 17건 모두 조회 실패: HTTP 403: https://twilio.devpost.com/`.
+- 원인: Devpost가 상세 페이지와 `devpost.com/hackathons`에 Cloudflare challenge를 걸었다(응답 `403 Forbidden`, `Cf-Mitigated: challenge`). 2026-12-18 로컬 PC에서도 수집기 UA·브라우저 UA 모두 403이다. 목록 API와 robots.txt는 200이지만 목록 API에는 국가 자격 문구와 정확한 마감 시각이 없어 한국 참가 근거를 확인할 수 없다.
+- 사용자 결정: DACON·지피터스처럼 수집 중단. 막은 요청을 우회하지 않는다.
+- 변경: 기본 레지스트리에서 devpost 제외(어댑터 보존, 활성 15출처), `RETIRED_SOURCES`에 devpost 추가. 원본 JSON 수정 없음. 레지스트리 순서 테스트 3개에서 devpost를 뺐다.
+- 검증: 재현 테스트 먼저 추가(레지스트리·로더 실패 확인) → Python 377·Node 124 통과. 오늘 상태 파일로 `tools/check_source_health.py`: 수정 전 exit 1(연속 실패 1곳/16곳) → devpost가 빠진 상태 exit 0(0곳/15곳). 같은 데이터로 로컬 Edge 1440: 실패 문구·Devpost 표기 없음·pageerror 0(공개 사이트는 실패 문구 있음).
+- 운영 미배포: push·PR 병합·수동 수집·공개 JSON 확인 대기.

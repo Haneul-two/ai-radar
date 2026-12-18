@@ -7,7 +7,7 @@ const STATUS_URL = 'data/ingest-status.json';
 const STALE_AFTER_MS = 3 * 24 * 60 * 60 * 1000; // 하루 1회 수집 기준 3일 넘으면 지연
 const KINDS = ['event', 'contest', 'hackathon'];
 // 수집을 중단한 출처(사이트가 수집 서버 요청을 막음). 원본은 보존하고 화면에서만 제외한다.
-const RETIRED_SOURCES = new Set(['dacon', 'gpters']);
+const RETIRED_SOURCES = new Set(['dacon', 'gpters', 'devpost']);
 
 export function overlaySources(sources, statusSources) {
   const base = Array.isArray(sources) ? sources : [];

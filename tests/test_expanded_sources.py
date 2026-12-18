@@ -73,8 +73,9 @@ class AllowListTest(unittest.TestCase):
 
 class RegistryTest(unittest.TestCase):
     def test_active_sources_exclude_dacon_and_keep_priority(self):
-        self.assertEqual([s.id for s in default_sources()][:11], ["devpost", "wevity", "aisummit", "seocho", "nvidia", "aifesta", "contestkorea", "devevent", "aiexpo", "lotteax", "linkareer"])
+        self.assertEqual([s.id for s in default_sources()][:10], ["wevity", "aisummit", "seocho", "nvidia", "aifesta", "contestkorea", "devevent", "aiexpo", "lotteax", "linkareer"])
         self.assertNotIn('dacon', [s.id for s in default_sources()])
+        self.assertNotIn('devpost', [s.id for s in default_sources()])  # 2026-12-18 중단
 
 
 class JsonLdTest(unittest.TestCase):
