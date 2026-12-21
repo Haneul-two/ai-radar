@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import * as boardData from '../assets/data.mjs';
 import { overlaySources, loadBoardData, datasetFreshness, itemFlags } from '../assets/data.mjs';
 import { safeHttpsUrl } from '../assets/safe-url.mjs';
 import { parseDebug, isLocalHost } from '../assets/debug.mjs';
@@ -181,4 +182,8 @@ test('parseDebug: 알 수 없는 debug 값과 잘못된 now는 무시', () => {
   assert.equal(d.nowMs, null);
   assert.equal(d.enabled, false);
   assert.equal(parseDebug('', 'localhost').enabled, false);
+});
+
+test('RETIRED_SOURCES: 다른 프로젝트(Data Center)가 불러 쓰도록 중단 출처 목록을 내보낸다', () => {
+  assert.deepEqual([...(boardData.RETIRED_SOURCES ?? [])].sort(), ['dacon', 'devpost', 'gpters']);
 });
