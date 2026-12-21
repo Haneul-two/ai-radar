@@ -116,3 +116,5 @@ node --test tests/*.test.mjs
 - 2026-11-30 운영 배포 완료: PR #17 merge 26df647, 수집 run 46375701286 success, 데이터 37c54a8와 Pages built 일치. 공개 16출처 모두 ok, 실Edge 1440/390 실패 문구 없음·pageerror 0. 앞의 브랜치 서술은 당시 기록이다.
 
 - 2026-12-18 Devpost 수집 중단(상세 페이지 Cloudflare challenge HTTP 403, 활성 15출처). Python 377·Node 124 통과. 브랜치 `fix/devpost-retire-20261218`, 운영 미배포. 상세 `docs/HISTORY.md`.
+
+- 2026-12-21 운영 배포 완료: PR #18 merge 684354f, 수집 run 50715576685 success, 데이터 a7f0106과 Pages built 일치. 공개 15출처 모두 ok, 실Edge 1440/390 실패 문구 없음·pageerror 0. 앞의 운영 미배포 문구는 당시 기록이다.
