@@ -319,3 +319,4 @@
 - 변경: 기본 레지스트리에서 devpost 제외(어댑터 보존, 활성 15출처), `RETIRED_SOURCES`에 devpost 추가. 원본 JSON 수정 없음. 레지스트리 순서 테스트 3개에서 devpost를 뺐다.
 - 검증: 재현 테스트 먼저 추가(레지스트리·로더 실패 확인) → Python 377·Node 124 통과. 오늘 상태 파일로 `tools/check_source_health.py`: 수정 전 exit 1(연속 실패 1곳/16곳) → devpost가 빠진 상태 exit 0(0곳/15곳). 같은 데이터로 로컬 Edge 1440: 실패 문구·Devpost 표기 없음·pageerror 0(공개 사이트는 실패 문구 있음).
 - 운영 미배포: push·PR 병합·수동 수집·공개 JSON 확인 대기.
+- 운영 배포 완료(2026-12-21): PR #18 merge 684354f(CI python·node pass), 수동 수집 run 50715576685 success, 데이터 a7f0106과 Pages built 일치. 로그 "연속 실패 출처 0곳 / 전체 15곳". 공개 `ingest-status.json`(2026-12-21T02:37:55Z) 15출처 모두 ok·devpost 없음, 원본 617건 중 devpost 54건은 보존. 공개 실Edge 1440/390 실패 문구·Devpost 표기 없음·카드 85·가로 넘침 없음·pageerror 0. 병합 직전 Devpost 재요청도 403이었고 예약 수집은 12-16~12-20 5회 연속 실패했다. 해외 온라인 항목은 모두 Devpost에서 왔으므로 현재 화면에는 해외 온라인 해커톤이 없다. 앞의 운영 미배포 서술은 당시 기록이다.
