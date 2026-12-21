@@ -14,6 +14,8 @@
 
 ## Devpost (`devpost`)
 
+- **2026-12-18 수집 중단.** 2026-12-16부터 상세 페이지와 `devpost.com/hackathons`가 Cloudflare challenge(`403`, `Cf-Mitigated: challenge`)를 반환했다. GitHub 수집 서버와 로컬 PC 모두 막혔다. 목록 API는 열려 있지만 국가 자격 문구와 정확한 마감 시각이 없어 한국 참가 근거를 확인할 수 없다. 우회하지 않고 DACON·지피터스와 같이 기본 수집·화면에서 제외했다. 어댑터와 원본 JSON은 보존한다. 아래는 중단 전 방식이다.
+
 - 목록 `https://devpost.com/api/hackathons?search=AI&status[]=open&challenge_type[]=online&page=1` → `{hackathons, meta}`. 구조가 다르면 오류, `hackathons: []`는 정상 0건.
 - 필터: `themes`에 Machine Learning/AI, 위치 Online, `open_state=open`, `invite_only=false`. 통과분만 상세 1회 조회.
 - 상세: `#eligibility-list`(연령·학생 조건 + 국가 문구, 제외 국가는 `span[title]` tooltip), `[data-iso-date]` 정확한 마감 시각, `meta[name=description]` 한 줄 소개.
